@@ -1,0 +1,11 @@
+configured (bonus, fee share) {'WETH': (0.050000000000000044, 0.1), 'wstETH': (0.07000000000000006, 0.1), 'WBTC': (0.07000000000000006, 0.0), 'cbBTC': (0.08000000000000007, 0.1), 'weETH': (0.08000000000000007, 0.1), 'rETH': (0.07000000000000006, 0.1), 'tBTC': (0.08000000000000007, 0.1), 'LBTC': (0.08000000000000007, 0.1)}
+SparkLend fee $ 265932 unpriced collateral $ 109
+wstETH 33 received median 0.063 expected 0.063
+cbBTC 50 received median 0.072 expected 0.072
+WETH 202 received median 0.045 expected 0.045
+WBTC 11 received median 0.07 expected 0.07
+weETH 4 received median 0.072 expected 0.072
+LBTC 3 received median 0.072 expected 0.072
+tBTC 1 received median 0.072 expected 0.072
+rETH 2 received median 0.063 expected 0.063
+recorded deficits [('973a023a', '3689c216', 27950856981312326), ('973a023a', '3689c216', 15373679309766742), ('973a023a', 'e04d9ed7', 1177), ('87870bca', 'a0b86991', 6951), ('87870bca', '4c9edd58', 25294451623433), ('87870bca', 'a0b86991', 3811), ('87870bca', 'a0b86991', 4903), ('87870bca', 'a0b86991', 2678), ('87870bca', 'a0b86991', 25082), ('87870bca', 'a0b86991', 11695), ('87870bca', 'a0b86991', 28923), ('87870bca', 'a0b86991', 53670), ('87870bca', 'a0b86991', 32002), ('87870bca', 'dac17f95', 3757), ('87870bca', '40d16fc0', 27974707262356131), ('87870bca', 'dac17f95', 520), ('87870bca', '40d16fc0', 3523535461428042), ('4e033931', '40d16fc0', 149693500299454818)]

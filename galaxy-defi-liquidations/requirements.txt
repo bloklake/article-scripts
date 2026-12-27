@@ -1,0 +1,6 @@
+duckdb
+matplotlib
+pyarrow
+pycryptodome
+pytz
+requests

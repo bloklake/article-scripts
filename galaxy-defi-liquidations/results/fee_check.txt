@@ -1,0 +1,13 @@
+paired 6099 no fee 3 fee total $ 6017697
+WBTC 2037 median bonus 0.05 median fee share of bonus 0.2 $ 1479689
+WETH 1848 median bonus 0.05 median fee share of bonus 0.2 $ 3542156
+cbBTC 339 median bonus 0.075 median fee share of bonus 0.1 $ 412502
+wstETH 238 median bonus 0.06 median fee share of bonus 0.2 $ 330617
+rETH 131 median bonus 0.075 median fee share of bonus 0.1 $ 41530
+LINK 95 median bonus 0.07 median fee share of bonus 0.1 $ 8307
+AAVE 65 median bonus 0.075 median fee share of bonus 0.1 $ 8575
+weETH 60 median bonus 0.07 median fee share of bonus 0.1 $ 108127
+WETH configured bonus 0.050000000000000044 protocol fee 0.2
+WBTC configured bonus 0.050000000000000044 protocol fee 0.2
+cbBTC configured bonus 0.07499999999999996 protocol fee 0.1
+lowest WBTC price at a liquidation (40761.40684673949, 26564198)
