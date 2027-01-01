@@ -1,0 +1,31 @@
+Senders per day
+  2026-12-16: 402,971 (285,950 sent one transaction)
+  2026-12-17: 1,106,575 (963,432 sent one transaction)
+  2026-12-18: 2,534,347 (2,279,303 sent one transaction)
+  2026-12-19: 286,664 (190,386 sent one transaction)
+  2026-12-20: 100,385 (36,348 sent one transaction)
+  2026-12-23: 116,199 (48,082 sent one transaction)
+  2026-12-30: 97,650 (38,774 sent one transaction)
+
+Addresses that used only the ten destinations on Dec 16: 265,234 of 402,971
+  sent ether in a plain transfer, Dec 17-20: 260,592 (98.2%)
+  active on Dec 23 or Dec 30: 2
+
+By destination: addresses, sent ether away, most of them to one wallet
+  0x474bc738f151d528b83eded6e524cc11db80c298: 97,339 / 97,339 / 7,298
+  0xc31f1fc1b0a381b476b17d350f72ab225fb38600: 65,082 / 65,082 / 65,082
+  0xcc270049cf18669da17c8da3203b12095a8eb3f9: 40,073 / 40,073 / 40,073
+  0xb68232e877716adeb6ebec451421c8792205cd2a: 18,817 / 18,817 / 18,817
+  0x0d34f42d39ac11c5e83984de80bf2fa05ab5ea56: 11,938 / 11,472 / 644
+  0x7801dbdc37c930e28e796368caf91a53a45d4a5f: 9,594 / 9,594 / 9,594
+  0x2419e05140de2b9e6f01324b4a5d55d4a7c66fa5: 7,540 / 7,540 / 3,863
+  0x83c4273b887267a228db82bbd361b3b716a6378a: 7,087 / 7,087 / 7,087
+  0xa17e14fda495702f07bf236505367eb205f2f450: 4,176 / 0 / 0
+  0x23bdb9449976e9fda099f598f8973f464bd0b665: 3,588 / 3,588 / 3,587
+
+Dec 18: wallets receiving plain ether transfers from the most senders
+  0x3b1fa59f68098e56d68f4390e7cbe41ea1331f7a: 588,900 senders, 75.5 ETH
+  0x6d63759137f8fa6e98ee90a7538d19e446dd4ff2: 506,091 senders, 31.4 ETH
+  0x3ac1ca1bdd845de993c20f58525b56659ce65556: 183,757 senders, 13.8 ETH
+
+Sample of 1,000, now: median ether left 0.000000193, 95th percentile 0.000000419, holding over 0.0001 ETH: 1

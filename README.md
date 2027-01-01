@@ -9,6 +9,7 @@ them.
 | Folder | What it does | Chain | Data | Time to run |
 |---|---|---|---:|---:|
 | [`galaxy-defi-liquidations`](galaxy-defi-liquidations/) | Rebuilds the liquidation figures in Galaxy Research's report on the December 2026 crash, and measures the fees that liquidation events leave out | Ethereum | 5.8 MB | about 30 seconds |
+| [`robinhood-chain-2026`](robinhood-chain-2026/) | Follows the addresses that left Robinhood Chain in December 2026 | Robinhood Chain | 1.9 GB | about 7 minutes |
 
 ## What you need
 
